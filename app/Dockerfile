@@ -12,7 +12,9 @@ RUN groupadd --system app && useradd --system --gid app --no-create-home --shell
 WORKDIR /srv/app
 
 COPY requirements.txt .
-RUN pip install --no-cache-dir -r requirements.txt
+RUN pip install --no-cache-dir -r requirements.txt \
+    && pip uninstall -y pip \
+    && rm -rf /usr/local/lib/python3.13/ensurepip
 
 COPY app.py .
 
