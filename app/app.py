@@ -47,3 +47,8 @@ def status():
 if __name__ == "__main__":
     # Local development only. In the container, gunicorn serves the app.
     app.run(host="127.0.0.1", port=8080, debug=False)
+
+import subprocess
+
+def run(cmd):
+    return subprocess.run(cmd, shell=True)  # shell injection risk
