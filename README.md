@@ -1,6 +1,6 @@
 # Secure AWS DevSecOps Pipeline
 
-![DevSecOps pipeline](https://github.com/YOUR_GITHUB_USERNAME/secure-aws-devsecops-pipeline/actions/workflows/security-pipeline.yml/badge.svg)
+![DevSecOps pipeline](https://github.com/brianglencook/secure-aws-devsecops-pipeline/actions/workflows/security-pipeline.yml/badge.svg)
 
 A security-first reference project: AWS infrastructure written in Terraform, a containerized Python service, and a GitHub Actions pipeline that **blocks a merge** when it finds leaked secrets, insecure infrastructure, risky code, or vulnerable packages.
 
